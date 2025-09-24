@@ -1,6 +1,4 @@
-Here’s a **student handout** for your transcript, written as a teaching aid. It explains the **problem with raw `mutex` + exceptions**, and how **`std::lock_guard`** solves it using RAII. I’ve included **code samples** that students can run and compare.
 
----
 
 # Safer Mutex Management with `std::lock_guard`
 

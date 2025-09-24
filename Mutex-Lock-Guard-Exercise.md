@@ -1,4 +1,8 @@
-First read the details here, then do the exercise:
+First read the details here:
+
+https://github.com/varoonsahgal/cpp-multithreading-course/wiki/Safer-Mutex-Management
+
+Then do the exercise:
 
 Rewrite the unscramble program
 

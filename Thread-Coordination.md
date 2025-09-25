@@ -14,6 +14,8 @@
 * Worker B tells the manager: *“I’ve finished the image.”*
 * Manager notifies Worker A: *“You can continue.”*
 
+<img width="496" height="324" alt="Screenshot 2025-09-25 at 9 52 45 AM" src="https://github.com/user-attachments/assets/95f8e4fa-fd2a-45a2-8913-78f43053039b" />
+
 ---
 
 ## 💻 In Multithreaded Programs

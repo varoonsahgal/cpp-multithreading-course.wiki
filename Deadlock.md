@@ -1,4 +1,3 @@
-Here’s a **student handout** based on your transcript, written as a clear teaching resource. It explains the concept of **deadlock**, shows the classic mutex example, and includes code samples students can run.
 
 ---
 
@@ -16,6 +15,11 @@ Here’s a **student handout** based on your transcript, written as a clear teac
   * Neither can continue → program is stuck.
 
 👉 Deadlock is the **second most common multithreading problem** (after data races).
+
+Read here for more on why deadlock happens: 
+
+https://github.com/varoonsahgal/cpp-multithreading-course/wiki/Why-Deadlock-Happens
+
 
 ---
 

@@ -125,12 +125,10 @@ void threadB() {
 
 ---
 
-✅ **Student Exercise:**
+✅ **Exercise:**
 
 * Run the “Deadlock” code → observe that it hangs.
 * Modify it so both threads lock `mutex1` then `mutex2` → program finishes.
 * Think of a real-world scenario where two people/processes could deadlock (e.g., two drivers at a one-lane bridge).
 
 ---
-
-Would you like me to also prepare a **diagram (two threads, two mutexes, arrows showing circular wait)** for the handout, so students can *visualize* the deadlock cycle?

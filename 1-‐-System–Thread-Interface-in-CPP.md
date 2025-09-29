@@ -1,4 +1,6 @@
+## Pre-req reading
 
+Read here before reading this: https://github.com/varoonsahgal/cpp-multithreading-course/wiki/.5-%E2%80%90-System-Threads-and-CPP
 ---
 
 ## 1. Standard C++ Threads vs System Threads

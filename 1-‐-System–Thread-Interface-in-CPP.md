@@ -1,6 +1,6 @@
 
 
-# System–Thread Interface in C++
+# System Thread Interface in C++
 
 # Pre-req reading
 

@@ -1,10 +1,10 @@
 
 
-# 📝 System–Thread Interface in C++
+# System–Thread Interface in C++
 
-# pre-req reading
+# Pre-req reading
 
-Read here: https://github.com/varoonsahgal/cpp-multithreading-course/wiki/.5-%E2%80%90-System-Threads-and-CPP
+Read here before reading this: https://github.com/varoonsahgal/cpp-multithreading-course/wiki/.5-%E2%80%90-System-Threads-and-CPP
 
 
 ## 1. Standard C++ Threads vs System Threads

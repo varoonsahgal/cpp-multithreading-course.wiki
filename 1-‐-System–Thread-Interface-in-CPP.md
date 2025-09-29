@@ -59,6 +59,7 @@ int main() {
     t.join();
 }
 ```
+We use auto because thread.native_handle() returns a system-specific type that isn’t portable across platforms. auto lets the compiler deduce it correctly without tying your code to one OS.
 
 ---
 

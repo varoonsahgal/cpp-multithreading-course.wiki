@@ -3,7 +3,7 @@
 
 ### Part 1 – Observe the Problem
 
-* Create a program where **two or more threads** each print a short string (like `"abc"`, `"123"`, `"XYZ"`) to `std::cout`.
+* Create a program where **3 or more threads** each print a short string (like `"abc"`, `"123"`, `"XYZ"`) to `std::cout`.
 * Do **not** use any synchronization at first.
 * Run the program several times and observe that the output is often **scrambled** (e.g., `"a1bXc23"`) because the threads interleave.
 

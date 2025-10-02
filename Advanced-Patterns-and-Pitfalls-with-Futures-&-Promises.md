@@ -1,8 +1,8 @@
-# Advanced Patterns and Pitfalls with Futures & Promises (Part 4)
+# Advanced Patterns and Pitfalls with Futures & Promises
 
 ---
 
-## 1. Recap
+## 1. Recap of part 3
 
 * `std::promise` and `std::future` let threads communicate one result or exception.
 * `std::async` and `std::packaged_task` simplify task launching.

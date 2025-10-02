@@ -1,6 +1,3 @@
-
----
-
 # Advanced Patterns and Pitfalls with Futures & Promises (Part 4)
 
 ---
